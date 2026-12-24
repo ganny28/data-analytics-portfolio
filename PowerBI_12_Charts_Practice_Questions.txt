@@ -1,0 +1,191 @@
+IMPORTANT:
+- The dataset is synthetic practice data, not actual D-Mart proprietary data.
+- Import the TXT file into Power BI using "|" as the delimiter.
+- Use Net_Sales for sales/value analysis unless a question specifically asks for Profit or Quantity.
+- For charts using dates, use Order_Date and select Month/Date hierarchy as appropriate.
+
+1. STACKED BAR CHART
+Question 1:
+Create a Stacked Bar Chart to compare Net Sales by City, with Category used as the Legend. 
+Requirements:
+- Y-axis: City
+- X-axis: Sum of Net_Sales
+- Legend: Category
+- Sort cities from highest to lowest total Net Sales.
+- Add a suitable data label/title.
+Task: Identify which city has the highest overall Net Sales and which Category contributes the largest portion of that city's sales.
+
+Question 2:
+Create a Stacked Bar Chart showing Net Sales by Category, split by Payment_Mode.
+Requirements:
+- Y-axis: Category
+- X-axis: Sum of Net_Sales
+- Legend: Payment_Mode
+Task: Compare the payment-mode contribution within each category and identify the dominant payment mode for the category with the highest sales.
+
+2. STACKED COLUMN CHART
+Question 1:
+Create a Stacked Column Chart to show monthly Net Sales, with Category as the Legend.
+Requirements:
+- X-axis: Order_Date by Month
+- Y-axis: Sum of Net_Sales
+- Legend: Category
+Task: Identify the month with the highest total Net Sales and determine which category contributed the most to that month.
+
+Question 2:
+Create a Stacked Column Chart to compare Net Sales by City, split by Category.
+Task: Determine whether the same category is the largest contributor in all cities or whether the leading category changes by city.
+
+3. CLUSTERED BAR CHART
+Question 1:
+Create a Clustered Bar Chart comparing Net Sales across Stores.
+Requirements:
+- Y-axis: Store
+- X-axis: Sum of Net_Sales
+- No Legend required.
+Task: Rank the six stores from highest to lowest Net Sales and identify the top-performing store.
+
+Question 2:
+Create a Clustered Bar Chart showing Profit by Category.
+Requirements:
+- Y-axis: Category
+- X-axis: Sum of Profit
+Task: Identify the category generating the highest total Profit and compare it with the category having the lowest Profit.
+
+4. CLUSTERED COLUMN CHART
+Question 1:
+Create a Clustered Column Chart comparing Quantity Sold by Category.
+Requirements:
+- X-axis: Category
+- Y-axis: Sum of Quantity
+Task: Which category has the highest quantity sold?
+
+Question 2:
+Create a Clustered Column Chart comparing Net Sales and Profit by Category.
+Requirements:
+- X-axis: Category
+- Y-axis: Sales and Profit measures.
+Task: Compare the two measures and identify categories with high sales but relatively lower profit.
+
+5. 100% STACKED BAR CHART
+Question 1:
+Create a 100% Stacked Bar Chart to analyze the percentage contribution of Payment_Mode within each City.
+Requirements:
+- Y-axis: City
+- X-axis: Net Sales
+- Legend: Payment_Mode
+Task: For each city, identify the payment mode with the highest percentage share. Explain why this visual is useful for comparing proportions rather than absolute sales.
+
+Question 2:
+Create a 100% Stacked Bar Chart showing the percentage mix of Categories within each Store.
+Requirements:
+- Y-axis: Store
+- X-axis: Net Sales
+- Legend: Category
+Task: Identify the store with the most balanced category mix and the store most dependent on one category.
+
+6. 100% STACKED COLUMN CHART
+Question 1:
+Create a 100% Stacked Column Chart showing the percentage distribution of Category sales across Cities.
+Requirements:
+- X-axis: City
+- Y-axis: Net Sales
+- Legend: Category
+Task: Compare the category mix between cities and identify the city where one category dominates the most.
+
+Question 2:
+Create a 100% Stacked Column Chart showing Payment_Mode distribution by Category.
+Task: Identify which category has the highest percentage of UPI sales and which category has the highest percentage of Cash sales.
+
+7. LINE CHART
+Question 1:
+Create a Line Chart showing the trend of Net Sales over Order_Date.
+Requirements:
+- X-axis: Order_Date
+- Y-axis: Sum of Net_Sales
+Task: Identify the highest-sales date and describe the overall sales trend.
+
+Question 2:
+Create a Line Chart showing Net Sales over time with Category as the Legend.
+Task: Compare category sales trends and identify categories with noticeable peaks or changes over the period.
+
+8. AREA CHART
+Question 1:
+Create an Area Chart showing total Net Sales over time.
+Requirements:
+- X-axis: Order_Date
+- Y-axis: Sum of Net_Sales
+Task: Identify the periods where the sales area increases sharply and the period with the highest sales.
+
+Question 2:
+Create an Area Chart showing Quantity Sold over time.
+Task: Compare the movement of quantity sold with the Net Sales trend. Identify whether higher quantity periods generally correspond to higher sales.
+
+9. STACKED AREA CHART
+Question 1:
+Create a Stacked Area Chart showing Net Sales over time, split by Category.
+Requirements:
+- X-axis: Order_Date
+- Y-axis: Sum of Net_Sales
+- Legend: Category
+Task: Identify which category contributes the largest area overall and observe whether the category mix changes over time.
+
+Question 2:
+Create a Stacked Area Chart showing Net Sales over time by City.
+Task: Identify which city contributes most to sales during the highest-sales period.
+
+10. 100% STACKED AREA CHART
+Question 1:
+Create a 100% Stacked Area Chart showing the percentage contribution of each Category to total Net Sales over time.
+Task: Observe how the sales mix changes over time and identify whether any category becomes more or less dominant.
+
+Question 2:
+Create a 100% Stacked Area Chart showing Payment_Mode as the Legend and Order_Date on the X-axis.
+Task: Analyze whether the proportion of UPI, cards, and cash changes over time.
+
+11. LINE AND STACKED COLUMN CHART
+Question 1:
+Create a Line and Stacked Column Chart to show monthly Net Sales by Category with Profit as the line.
+Requirements:
+- X-axis: Order_Date by Month
+- Column Y-axis: Net Sales
+- Column Legend: Category
+- Line Y-axis: Profit
+Task: Identify the month with the highest Net Sales and check whether the same month also has the highest Profit.
+
+Question 2:
+Create a Line and Stacked Column Chart showing Net Sales by City and Quantity as the line.
+Requirements:
+- X-axis: City
+- Column: Net Sales
+- Column Legend: Category
+- Line: Sum of Quantity
+Task: Compare sales value with quantity sold and identify any city where high quantity does not correspond to the highest sales.
+
+12. LINE AND CLUSTERED COLUMN CHART
+Question 1:
+Create a Line and Clustered Column Chart comparing Net Sales and Profit by Category.
+Requirements:
+- X-axis: Category
+- Column Y-axis: Net Sales
+- Line Y-axis: Profit
+Task: Identify the category with the highest Net Sales and determine whether it also has the highest Profit.
+
+Question 2:
+Create a Line and Clustered Column Chart showing Store-level Net Sales as columns and Quantity Sold as a line.
+Requirements:
+- X-axis: Store
+- Column Y-axis: Net Sales
+- Line Y-axis: Quantity
+Task: Compare sales value with quantity sold for each store. Identify any store with high quantity but comparatively lower sales value.
+
+GENERAL STUDENT INSTRUCTIONS
+1. Import the cleaned csv file into Power BI.
+2. Create all 12 visual types shown in the class.
+3. Use meaningful chart titles.
+4. Format Net Sales and Profit as currency/whole-number values where appropriate.
+5. Turn on data labels where they improve readability.
+6. Sort charts logically (usually descending sales or chronological dates).
+7. Do not create a separate visual for every question unless instructed; the same visual can be modified and reused.
+8. After completing each question, write 1–2 observations in your notebook/report.
+9. Focus on understanding which field belongs in Axis, Legend, Values, and Line Y-axis rather than only reproducing the chart.
