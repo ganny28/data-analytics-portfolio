@@ -6,9 +6,9 @@ MCA Data Science student at SIMMC, Pune (2025–2027). Practical projects in Exc
 
 ## Healthcare operations analytics
 
-[Excel dashboard](Healthcare-Operations-Dashboard.xlsx) · [Interactive HTML](Healthcare-Interactive.html) · [Power BI rebuild guide](Healthcare-PowerBI-Guide.md) · [Aggregate data](Healthcare-Aggregated-Data.csv)
+[Excel dashboard](Healthcare-Operations-Dashboard.xlsx) · [Power BI project draft (PBIP ZIP)](Healthcare-Operations-PowerBI-PBIP.zip) · [Interactive HTML](Healthcare-Interactive.html) · [Power BI guide](Healthcare-PowerBI-Guide.md) · [Aggregate data](Healthcare-Aggregated-Data.csv)
 
-Analysis of 1,986 classified visit records after duplicate and missing-record checks. Mean waiting time: 35.74 minutes; mean stay: 2.86 days; recorded readmission flag share: 13.25%. The Power BI guide includes DAX measures and visual assembly instructions, not a native PBIX.
+Analysis of 1,986 classified visit records after duplicate and missing-record checks. Mean waiting time: 35.74 minutes; mean stay: 2.86 days; recorded readmission flag share: 13.25%. The PBIP contains DAX measures, report visuals and slicers; Desktop validation is pending.
 
 ![Healthcare operations dashboard](Healthcare-Operations-Dashboard-Preview.png)
 
@@ -22,7 +22,11 @@ An analysis of 87,392 cleaned hotel booking records. The redesigned workbook has
 
 ## D-Mart retail sales | Power BI
 
-[Native retail sales report (PBIX)](DMart-Sales-Analysis.pbix) · [CSV](DMart_Sales_Cleaned_60_Records.csv) · [Project details](Native-Projects.md)
+[Original native report (PBIX)](DMart-Sales-Analysis.pbix) · [Redesigned project draft (PBIP ZIP)](DMart-Sales-PowerBI-PBIP.zip) · [CSV](DMart_Sales_Cleaned_60_Records.csv) · [Project details](Native-Projects.md)
+
+60 practice transactions: net sales INR 41,304.85, profit INR 6,730.17, 180 units and 16.3% margin. The image below is an independent data-based reference preview, not a screenshot of the original PBIX.
+
+![D-Mart sales reference preview](DMart-Sales-Dashboard-Preview.png)
 
 ## Employee workforce analytics | Excel
 
@@ -40,26 +44,26 @@ The three case studies below use synthetic data.
 
 [Download workbook](Excel-Inventory-Reorder.xlsx) · [Source data](inventory-data.csv)
 
-A formula-driven workbook with 120 SKUs, reorder point, shortfall, stock value, conditional formatting and a dashboard. Total inventory value is INR 9,832,959; 60 SKUs need replenishment under the sample rule. Filter the Inventory tab to identify the affected SKUs and edit input data to update the dashboard.
+A formula-driven workbook with 120 SKUs, reorder point, shortfall, stock value, conditional formatting and a dashboard. Total inventory value is INR 9,832,959; 60 SKUs need replenishment under the sample rule. Filter Inventory to identify affected SKUs and edit inputs to update the dashboard.
 
 ![Excel dashboard](excel-preview.png)
 
 ### Power BI — Retail sales and profitability
 
-[Download starter project](PowerBI-Retail-Sales.zip) · [Interactive reference dashboard](PowerBI-Retail-Interactive.html)
+[Power BI project draft (PBIP ZIP)](Retail-Profitability-PowerBI-PBIP.zip) · [Starter project](PowerBI-Retail-Sales.zip) · [Interactive reference dashboard](PowerBI-Retail-Interactive.html)
 
-720 synthetic orders in 2025. Includes CSV, Power Query M, DAX measures, a theme, report assembly steps and validation totals. Net sales are INR 2.91 million with a 35.9% gross margin.
+720 synthetic orders in 2025. The project includes an embedded dataset, DAX measures, 4 KPI cards, charts and slicers. Net sales are INR 2.91 million with a 35.9% gross margin. Desktop validation is pending.
 
 ![Retail reference dashboard](powerbi-preview.png)
 
 ### Tableau — Delivery reliability
 
-[Download starter project](Tableau-Delivery-Reliability.zip) · [Interactive reference dashboard](Tableau-Delivery-Interactive.html)
+[Packaged workbook draft (TWBX)](Delivery-Reliability-Tableau.twbx) · [Starter project](Tableau-Delivery-Reliability.zip) · [Interactive reference dashboard](Tableau-Delivery-Interactive.html)
 
-640 synthetic shipments in 2025. Includes CSV, Tableau calculations, dashboard assembly steps and check totals. The on-time rate is 82.2%, below the illustrative 90% target.
+640 synthetic shipments in 2025. Workbook draft includes a bundled CSV, four worksheets and a dashboard definition. On-time rate is 82.2%, below the illustrative 90% target. Tableau Desktop validation is pending.
 
 ![Delivery reference dashboard](tableau-preview.png)
 
-## Notes
+## Notes and validation
 
-These are practice projects, not client or employment work. The redesigned Excel dashboards are assisted revisions. Healthcare and employee public data is aggregated, with no individual records or identifiers. The original hotel Excel workbook and D-Mart PBIX are native files. The healthcare Power BI guide and other Power BI/Tableau starter packages require assembly in the respective desktop application. Download standalone HTML dashboards and open them in a modern browser; they are not native Power BI or Tableau reports.
+These are practice projects, not client or employment work. The redesigned dashboards are assisted revisions. Public healthcare and employee data is aggregated, with no individual records or identifiers. The original hotel Excel workbook and D-Mart PBIX are native files. New PBIP and TWBX packages are native-format source drafts: archive structure and JSON/XML syntax have been checked, but they have not been opened in their desktop applications. See [native-format validation and opening instructions](Native-BI-Validation.md). Download standalone HTML dashboards and open in a modern browser; they are not native Power BI or Tableau reports.
