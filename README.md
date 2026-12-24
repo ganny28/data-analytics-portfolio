@@ -1,8 +1,21 @@
-# Data analytics portfolio
+# Data analytics portfolio | Ganesh Kumbhar
 
-Three practical learning case studies for inventory planning, retail profitability and delivery reliability. All datasets are synthetic and clearly labeled; the case studies are not employment or client work.
+MCA Data Science student at SIMMC, Pune (2025–2027). Practical projects in Excel, Power BI and Tableau, with a focus on data cleaning, business KPIs and dashboard design.
 
-## 1. Excel — Inventory reorder review
+## Original native projects
+
+| Project | Tool | Files |
+|---|---|---|
+| Hotel booking dashboard | Excel | [Workbook](Hotel-Booking-Dashboard.xlsx) |
+| Retail sales analysis | Power BI | [PBIX](DMart-Sales-Analysis.pbix) · [CSV](DMart_Sales_Cleaned_60_Records.csv) |
+
+[Read project details, metrics and validation notes](Native-Projects.md). These are practice projects, not client or employment work.
+
+## Additional practice case studies
+
+The three case studies below use synthetic data.
+
+### Excel — Inventory reorder review
 
 [Download workbook](Excel-Inventory-Reorder.xlsx) · [Source data](inventory-data.csv)
 
@@ -10,17 +23,17 @@ A formula-driven workbook with 120 SKUs, reorder point, shortfall, stock value, 
 
 ![Excel dashboard](excel-preview.png)
 
-## 2. Power BI — Retail sales and profitability
+### Power BI — Retail sales and profitability
 
-[Download starter project](PowerBI-Retail-Sales.zip)
+[Download starter project](PowerBI-Retail-Sales.zip) · [Interactive reference dashboard](PowerBI-Retail-Interactive.html)
 
 720 synthetic orders in 2025. Includes CSV, Power Query M, DAX measures, a theme, report assembly steps and validation totals. Net sales are INR 2.91 million with a 35.9% gross margin.
 
 ![Retail reference dashboard](powerbi-preview.png)
 
-## 3. Tableau — Delivery reliability
+### Tableau — Delivery reliability
 
-[Download starter project](Tableau-Delivery-Reliability.zip)
+[Download starter project](Tableau-Delivery-Reliability.zip) · [Interactive reference dashboard](Tableau-Delivery-Interactive.html)
 
 640 synthetic shipments in 2025. Includes CSV, Tableau calculations, dashboard assembly steps and check totals. The on-time rate is 82.2%, below the illustrative 90% target.
 
@@ -28,15 +41,6 @@ A formula-driven workbook with 120 SKUs, reorder point, shortfall, stock value, 
 
 ## Status
 
-Excel workbook is generated with formulas and editable charts. The Power BI and Tableau starter packages include independently calculated reference images, not native application screenshots. Assemble and verify the reports in Power BI Desktop and Tableau before calling them finished native reports.
+The original hotel Excel workbook and retail PBIX report are native files. The additional inventory workbook contains editable formulas and charts. The other Power BI and Tableau starter packages include independently calculated reference images, not native application screenshots. Assemble and verify these starter reports in Power BI Desktop and Tableau before calling them finished native reports.
 
-
-
-## Interactive dashboard previews
-
-Download either standalone HTML file and open it in a modern browser. Filters recalculate KPI cards and charts, and Export selected CSV downloads the filtered rows. No server is required.
-
-- [Retail profitability interactive dashboard](PowerBI-Retail-Interactive.html) — region, category and quarter filters.
-- [Delivery reliability interactive dashboard](Tableau-Delivery-Interactive.html) — hub, transport mode and quarter filters.
-
-These interactive previews use the same synthetic datasets as the starter packages; they are not native Power BI or Tableau reports.
+Download either standalone HTML preview and open it in a modern browser. Filters recalculate KPI cards and charts; Export selected CSV downloads filtered rows. No server is required. These previews are not native Power BI or Tableau reports.
