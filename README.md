@@ -2,14 +2,19 @@
 
 MCA Data Science student at SIMMC, Pune (2025–2027). Practical projects in Excel, Power BI and Tableau, with a focus on data cleaning, business KPIs and dashboard design.
 
-## Original native projects
+## Hotel booking performance | Excel
 
-| Project | Tool | Files |
-|---|---|---|
-| Hotel booking dashboard | Excel | [Workbook](Hotel-Booking-Dashboard.xlsx) |
-| Retail sales analysis | Power BI | [PBIX](DMart-Sales-Analysis.pbix) · [CSV](DMart_Sales_Cleaned_60_Records.csv) |
+[Redesigned interactive workbook](Hotel-Booking-Performance-Dashboard.xlsx) · [Original workbook](Hotel-Booking-Dashboard.xlsx) · [Validation notes](Native-Projects.md)
 
-[Read project details, metrics and validation notes](Native-Projects.md). These are practice projects, not client or employment work.
+An analysis of 87,392 cleaned hotel booking records. The redesigned workbook has eight formula-linked KPIs, two dropdown filters and four native charts. The average daily rate is 106.34, the cancellation rate is 27.5%, and noncancelled booking value is 22.98 million. The redesigned workbook is an assisted revision of the original practice dashboard and uses aggregated source data.
+
+![Hotel booking performance dashboard](Hotel-Dashboard-Preview.png)
+
+## Original native Power BI project
+
+[Retail sales report (PBIX)](DMart-Sales-Analysis.pbix) · [CSV](DMart_Sales_Cleaned_60_Records.csv) · [Project details](Native-Projects.md)
+
+These are practice projects, not client or employment work.
 
 ## Additional practice case studies
 
@@ -41,6 +46,6 @@ A formula-driven workbook with 120 SKUs, reorder point, shortfall, stock value, 
 
 ## Status
 
-The original hotel Excel workbook and retail PBIX report are native files. The additional inventory workbook contains editable formulas and charts. The other Power BI and Tableau starter packages include independently calculated reference images, not native application screenshots. Assemble and verify these starter reports in Power BI Desktop and Tableau before calling them finished native reports.
+The hotel Excel workbooks and retail PBIX report are native files. The additional inventory workbook contains editable formulas and charts. The other Power BI and Tableau starter packages include independently calculated reference images, not native application screenshots. Assemble and verify these starter reports in Power BI Desktop and Tableau before calling them finished native reports.
 
 Download either standalone HTML preview and open it in a modern browser. Filters recalculate KPI cards and charts; Export selected CSV downloads filtered rows. No server is required. These previews are not native Power BI or Tableau reports.
