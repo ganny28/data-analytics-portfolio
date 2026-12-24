@@ -30,3 +30,13 @@ A formula-driven workbook with 120 SKUs, reorder point, shortfall, stock value, 
 
 Excel workbook is generated with formulas and editable charts. The Power BI and Tableau starter packages include independently calculated reference images, not native application screenshots. Assemble and verify the reports in Power BI Desktop and Tableau before calling them finished native reports.
 
+
+
+## Interactive dashboard previews
+
+Download either standalone HTML file and open it in a modern browser. Filters recalculate KPI cards and charts, and Export selected CSV downloads the filtered rows. No server is required.
+
+- [Retail profitability interactive dashboard](PowerBI-Retail-Interactive.html) — region, category and quarter filters.
+- [Delivery reliability interactive dashboard](Tableau-Delivery-Interactive.html) — hub, transport mode and quarter filters.
+
+These interactive previews use the same synthetic datasets as the starter packages; they are not native Power BI or Tableau reports.
