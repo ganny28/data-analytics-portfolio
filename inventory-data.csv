@@ -1,0 +1,121 @@
+SKU,Category,Warehouse,On hand,Daily demand,Lead days,Safety days,Unit cost (INR)
+SKU-001,Electrical,Pune,81,9,7,5,169
+SKU-002,Hardware,Nashik,326,24,11,5,483
+SKU-003,Packaging,Nagpur,631,17,14,6,534
+SKU-004,Office supplies,Pune,80,3,12,6,504
+SKU-005,Electrical,Nashik,19,7,3,5,806
+SKU-006,Hardware,Nagpur,455,19,12,2,233
+SKU-007,Packaging,Pune,174,7,9,5,58
+SKU-008,Office supplies,Nashik,136,7,14,4,913
+SKU-009,Electrical,Nagpur,773,24,15,6,669
+SKU-010,Hardware,Pune,171,17,3,5,317
+SKU-011,Packaging,Nashik,378,21,9,2,497
+SKU-012,Office supplies,Nagpur,205,7,14,5,537
+SKU-013,Electrical,Pune,228,11,12,6,655
+SKU-014,Hardware,Nashik,43,2,12,2,69
+SKU-015,Packaging,Nagpur,387,17,10,3,123
+SKU-016,Office supplies,Pune,35,14,4,5,117
+SKU-017,Electrical,Nashik,68,13,12,6,721
+SKU-018,Hardware,Nagpur,205,24,6,2,868
+SKU-019,Packaging,Pune,232,20,6,2,233
+SKU-020,Office supplies,Nashik,10,4,12,3,472
+SKU-021,Electrical,Nagpur,122,12,10,2,534
+SKU-022,Hardware,Pune,165,12,5,4,650
+SKU-023,Packaging,Nashik,79,23,4,4,403
+SKU-024,Office supplies,Nagpur,91,15,7,3,145
+SKU-025,Electrical,Pune,202,13,5,6,792
+SKU-026,Hardware,Nashik,302,14,14,6,474
+SKU-027,Packaging,Nagpur,190,17,14,4,475
+SKU-028,Office supplies,Pune,226,14,9,6,603
+SKU-029,Electrical,Nashik,90,18,6,3,498
+SKU-030,Hardware,Nagpur,17,4,4,3,764
+SKU-031,Packaging,Pune,234,15,11,5,31
+SKU-032,Office supplies,Nashik,568,22,7,6,896
+SKU-033,Electrical,Nagpur,30,11,6,3,487
+SKU-034,Hardware,Pune,496,24,15,4,266
+SKU-035,Packaging,Nashik,314,18,9,4,226
+SKU-036,Office supplies,Nagpur,40,23,14,4,933
+SKU-037,Electrical,Pune,36,9,11,3,624
+SKU-038,Hardware,Nashik,587,19,12,4,808
+SKU-039,Packaging,Nagpur,132,8,11,3,136
+SKU-040,Office supplies,Pune,15,2,8,3,379
+SKU-041,Electrical,Nashik,137,10,14,4,503
+SKU-042,Hardware,Nagpur,60,4,8,4,784
+SKU-043,Packaging,Pune,14,4,5,5,347
+SKU-044,Office supplies,Nashik,205,9,10,6,765
+SKU-045,Electrical,Nagpur,172,11,9,5,794
+SKU-046,Hardware,Pune,141,23,4,5,375
+SKU-047,Packaging,Nashik,454,24,6,5,861
+SKU-048,Office supplies,Nagpur,53,4,4,3,117
+SKU-049,Electrical,Pune,103,6,5,6,707
+SKU-050,Hardware,Nashik,78,6,14,4,49
+SKU-051,Packaging,Nagpur,213,16,13,5,26
+SKU-052,Office supplies,Pune,10,4,14,3,203
+SKU-053,Electrical,Nashik,116,5,10,2,306
+SKU-054,Hardware,Nagpur,262,13,15,2,50
+SKU-055,Packaging,Pune,34,7,15,5,531
+SKU-056,Office supplies,Nashik,297,19,6,5,426
+SKU-057,Electrical,Nagpur,8,3,15,4,819
+SKU-058,Hardware,Pune,74,6,15,5,490
+SKU-059,Packaging,Nashik,122,5,14,4,27
+SKU-060,Office supplies,Nagpur,26,14,3,2,778
+SKU-061,Electrical,Pune,370,16,9,3,94
+SKU-062,Hardware,Nashik,121,16,5,3,33
+SKU-063,Packaging,Nagpur,306,20,3,6,653
+SKU-064,Office supplies,Pune,101,18,13,2,379
+SKU-065,Electrical,Nashik,42,6,7,4,917
+SKU-066,Hardware,Nagpur,212,9,9,4,646
+SKU-067,Packaging,Pune,20,23,12,3,660
+SKU-068,Office supplies,Nashik,31,3,7,3,587
+SKU-069,Electrical,Nagpur,355,15,10,6,133
+SKU-070,Hardware,Pune,137,15,8,5,207
+SKU-071,Packaging,Nashik,121,12,7,4,109
+SKU-072,Office supplies,Nagpur,134,22,14,6,608
+SKU-073,Electrical,Pune,299,22,12,2,850
+SKU-074,Hardware,Nashik,57,9,4,2,355
+SKU-075,Packaging,Nagpur,102,18,4,5,49
+SKU-076,Office supplies,Pune,184,11,15,3,592
+SKU-077,Electrical,Nashik,149,20,5,2,387
+SKU-078,Hardware,Nagpur,152,24,5,4,723
+SKU-079,Packaging,Pune,96,11,6,2,740
+SKU-080,Office supplies,Nashik,30,2,5,3,610
+SKU-081,Electrical,Nagpur,151,22,6,2,397
+SKU-082,Hardware,Pune,82,3,12,3,911
+SKU-083,Packaging,Nashik,313,14,9,5,98
+SKU-084,Office supplies,Nagpur,26,20,4,4,795
+SKU-085,Electrical,Pune,49,11,11,5,647
+SKU-086,Hardware,Nashik,52,9,15,2,334
+SKU-087,Packaging,Nagpur,85,21,6,5,256
+SKU-088,Office supplies,Pune,107,5,10,4,735
+SKU-089,Electrical,Nashik,47,9,11,5,178
+SKU-090,Hardware,Nagpur,13,5,9,6,175
+SKU-091,Packaging,Pune,101,15,3,6,700
+SKU-092,Office supplies,Nashik,17,5,15,4,179
+SKU-093,Electrical,Nagpur,76,5,11,3,204
+SKU-094,Hardware,Pune,382,18,13,2,799
+SKU-095,Packaging,Nashik,182,19,3,6,256
+SKU-096,Office supplies,Nagpur,12,2,6,4,532
+SKU-097,Electrical,Pune,99,11,11,3,544
+SKU-098,Hardware,Nashik,74,10,10,5,263
+SKU-099,Packaging,Nagpur,38,17,4,6,725
+SKU-100,Office supplies,Pune,490,17,13,2,399
+SKU-101,Electrical,Nashik,24,2,6,4,122
+SKU-102,Hardware,Nagpur,229,15,9,2,703
+SKU-103,Packaging,Pune,13,5,5,6,644
+SKU-104,Office supplies,Nashik,556,21,12,6,856
+SKU-105,Electrical,Nagpur,252,23,4,5,294
+SKU-106,Hardware,Pune,148,16,9,6,917
+SKU-107,Packaging,Nashik,141,14,3,5,222
+SKU-108,Office supplies,Nagpur,164,20,12,6,286
+SKU-109,Electrical,Pune,70,9,8,2,704
+SKU-110,Hardware,Nashik,73,4,9,2,902
+SKU-111,Packaging,Nagpur,111,11,11,4,819
+SKU-112,Office supplies,Pune,48,23,12,4,479
+SKU-113,Electrical,Nashik,138,22,9,3,764
+SKU-114,Hardware,Nagpur,234,14,12,2,828
+SKU-115,Packaging,Pune,133,5,12,3,130
+SKU-116,Office supplies,Nashik,208,8,14,6,584
+SKU-117,Electrical,Nagpur,425,22,7,6,644
+SKU-118,Hardware,Pune,205,9,10,2,312
+SKU-119,Packaging,Nashik,109,13,7,4,223
+SKU-120,Office supplies,Nagpur,71,13,3,4,161
